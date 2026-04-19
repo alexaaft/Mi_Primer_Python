@@ -1,0 +1,20 @@
+import sys
+import datetime
+
+# Información de tu nueva estación de trabajo
+usuario = "Ingeniero"
+fecha_estreno = datetime.datetime.now().strftime("%d/%m/%Y %H:%M:%S")
+
+print(f"--- REPORTE DE SISTEMA ---")
+print(f"Usuario: {usuario}")
+print(f"Fecha de estreno: {fecha_estreno}")
+print(f"Versión de Python: {sys.version.split()[0]}")
+print(f"--------------------------")
+
+# Una pequeña prueba de cálculo para despertar al Ryzen 7
+print("Calculando capacidad de procesamiento...")
+rango = 10**6
+suma = sum(i for i in range(rango))
+
+print(f"Suma de 0 a {rango}: {suma}")
+print("¡Entorno operativo y listo para el análisis de datos!")
